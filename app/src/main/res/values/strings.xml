@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Smart Paste</string>
+    <string name="app_subtitle">Clean and format your text instantly</string>
+    <string name="label_select_preset">SELECT PRESET</string>
+    <string name="preset_pdf">PDF Text</string>
+    <string name="preset_lines">Line Breaks</string>
+    <string name="preset_spaces">Fix Spacing</string>
+    <string name="preset_code">Code/Data</string>
+    <string name="hint_input">Paste messy text here...</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_clean">Clean it</string>
+    <string name="label_output">CLEANED RESULT</string>
+    <string name="hint_output">Your cleaned text will appear here...</string>
+    <string name="stat_before">BEFORE</string>
+    <string name="stat_after">AFTER</string>
+    <string name="stat_reduced">REDUCED</string>
+    <string name="btn_copy">Copy Result</string>
+    <string name="btn_copied">✓ Copied!</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+    <string name="msg_copied">Cleaned text copied!</string>
+
+    <string name="widget_label">Paste Cleaner</string>
+    <string name="widget_description">Clean clipboard text in one tap</string>
+</resources>

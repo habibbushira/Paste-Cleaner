@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand - Based on New Icon (Sea Green / Teal) -->
+    <color name="accent">#2BAE86</color>
+    <color name="accent_dark">#1E7D61</color>
+    <color name="accent_light">#EBF7F3</color>
+
+    <!-- Highlights from icon (Gold/Yellow) -->
+    <color name="icon_gold">#FBC02D</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F8FAF9</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_secondary">#F1F5F3</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A2E26</color>
+    <color name="text_secondary">#526B61</color>
+    <color name="text_hint">#98A7A0</color>
+
+    <!-- Borders -->
+    <color name="border">#E0EAE5</color>
+    <color name="divider">#F1F5F3</color>
+
+    <!-- Preset button states -->
+    <color name="preset_active_bg">#2BAE86</color>
+    <color name="preset_active_text">#FFFFFF</color>
+    <color name="preset_inactive_bg">#F1F5F3</color>
+    <color name="preset_inactive_text">#526B61</color>
+
+    <!-- Widget -->
+    <color name="widget_bg">#2BAE86</color>
+</resources>
